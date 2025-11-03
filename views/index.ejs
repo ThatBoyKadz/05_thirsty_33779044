@@ -1,0 +1,7 @@
+<h2>Welcome to <%= shopName %> Shop</h2>
+<p>Here are some things that we sell:</p>
+<ul>
+  <% for (let i = 0; i < productCategories.length; i++) { %>
+    <li><%= productCategories[i] %></li>
+  <% } %>
+</ul>
